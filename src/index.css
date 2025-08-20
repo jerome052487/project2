@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  @apply transition-colors duration-300;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem; /* Adjust based on your navbar height */
+}
+/* Neon purple glow effect */
+.glow-purple {
+  box-shadow: 0 0 10px #a855f7, 0 0 20px #a855f7, 0 0 30px #a855f7;
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.glow-purple:hover {
+  box-shadow: 0 0 15px #a855f7, 0 0 25px #a855f7, 0 0 40px #a855f7;
+}
+/* Add this at the bottom of your App.css or global stylesheet */
+.glow-green-hover:hover {
+  box-shadow: 0 0 15px #39ff14, 0 0 25px #39ff14, 0 0 35px #39ff14;
+}
+.neon-green-glow {
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.neon-green-glow:hover {
+  box-shadow: 0 0 12px #39ff14, 0 0 24px #39ff14, 0 0 36px #39ff14;
+}
+@layer utilities {
+  .glow {
+    box-shadow: 0 0 10px 4px rgba(34, 255, 0, 0.6),
+                0 0 20px 6px rgba(34, 255, 0, 0.4),
+                0 0 30px 8px rgba(34, 255, 0, 0.2);
+  }
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Your custom utilities below ---- */
+@keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 10s ease infinite;
+}
+
+.shadow-neu {
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.1), -8px -8px 20px rgba(255,255,255,0.1);
+}
+@keyframes neon-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.1); opacity: 1; }
+}
+
+.animate-neon {
+  animation: neon-pulse 2s infinite ease-in-out;
+}
+
+.shadow-neu {
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.1), -8px -8px 20px rgba(255,255,255,0.1);
+}
+
+/* Radial gradient support if needed */
+.bg-gradient-radial {
+  background-image: radial-gradient(circle, var(--tw-gradient-stops));
+}
